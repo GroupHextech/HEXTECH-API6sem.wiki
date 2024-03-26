@@ -26,17 +26,15 @@
 
 
 * Detalhamento do Conteúdo e Fluxo dos Arquivos
-1. src/wsgi.py: Este arquivo é usado como o ponto de entrada para servir sua aplicação Flask usando um servidor WSGI. Ele importa a instância do app de 
+1. src/wsgi.py: Este arquivo é usado como o ponto de entrada para servir sua aplicação Flask usando um servidor WSGI. Ele importa a instância do app desrc/app.py e a executa se este arquivo for o módulo principal.
 
-2. src/app.py e a executa se este arquivo for o módulo principal.
+2. src/app.py: Aqui, a aplicação Flask é criada e configurada. Os CORS (Cross-Origin Resource Sharing) são habilitados para permitir solicitações de domínios cruzados. Este arquivo também registra blueprints, que são conjuntos de operações relacionadas que podem ser agrupadas.
 
-3. src/app.py: Aqui, a aplicação Flask é criada e configurada. Os CORS (Cross-Origin Resource Sharing) são habilitados para permitir solicitações de domínios cruzados. Este arquivo também registra blueprints, que são conjuntos de operações relacionadas que podem ser agrupadas.
+3. src/init.py: Este arquivo torna src um pacote Python. Ele importa model e schema, que são subpacotes usados para representar e validar dados, respectivamente.
 
-4. src/init.py: Este arquivo torna src um pacote Python. Ele importa model e schema, que são subpacotes usados para representar e validar dados, respectivamente.
+4. src/controller/init.py: Torna a pasta controller um módulo Python e importa os blueprints definidos nos arquivos dentro desta pasta. Isso facilita a organização das rotas e a lógica de negócios da aplicação.
 
-5. src/controller/init.py: Torna a pasta controller um módulo Python e importa os blueprints definidos nos arquivos dentro desta pasta. Isso facilita a organização das rotas e a lógica de negócios da aplicação.
-
-6. src/controller/test.py: Define um blueprint para um grupo de rotas. Um blueprint é uma maneira de organizar um grupo de rotas relacionadas. Neste arquivo, uma rota '/test' é definida, que simplesmente retorna a string "Hello, World!" quando acessada.
+5. src/controller/test.py: Define um blueprint para um grupo de rotas. Um blueprint é uma maneira de organizar um grupo de rotas relacionadas. Neste arquivo, uma rota '/test' é definida, que simplesmente retorna a string "Hello, World!" quando acessada.
 
 * Fluxo de Relacionamento entre os Arquivos
 1. wsgi.py é o ponto de entrada que, ao rodar, utiliza o app definido em app.py.
