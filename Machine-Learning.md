@@ -3,13 +3,12 @@
 # Guia rápido de Machine Learning
 
 Tópicos:
-
-* [Visão Geral](https://github.com/GroupHextech/HEXTECH-API6sem/wiki/Machine-Learning#vis%C3%A3o-geral)
+* [Introdução](https://github.com/GroupHextech/HEXTECH-API6sem/wiki/Machine-Learning#vis%C3%A3o-geral)
 * [Requisitos](https://github.com/GroupHextech/HEXTECH-API6sem/wiki/Machine-Learning#requisitos)
 * [Materiais de apoio](https://github.com/GroupHextech/HEXTECH-API6sem/wiki/Machine-Learning#materiais-de-apoio)
 
 
-## Visão Geral
+## Introdução
 
 ### O que é?
 Área da inteligência artificial que ensina os computadores a aprenderem com dados para tomarem decisões ou realizarem tarefas sem serem explicitamente programados para isso. Em vez de seguir instruções específicas, os programas de Machine Learning utilizam algoritmos que analisam dados e identificam padrões, permitindo que façam previsões ou tomem decisões com base nesses padrões. É como se os computadores fossem capazes de aprender com experiências passadas para realizar tarefas no futuro.
