@@ -6,7 +6,7 @@ Material UI é uma biblioteca de componentes React de código aberto que impleme
 
 ### Instalação Padrão
 
-Execute o seguinte comandos para adicionar o Material UI ao seu projeto:
+Execute o seguinte comando para adicionar o Material UI ao seu projeto:
 
 ```console
 npm install @mui/material @emotion/react @emotion/styled
