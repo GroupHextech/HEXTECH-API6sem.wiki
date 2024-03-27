@@ -49,3 +49,32 @@ Para usar o componente de fonte "Ícone" ou os ícones SVG Material prebuilt, vo
 ```console
 npm install @mui/icons-material
 ```
+
+## Iniciação Rápida
+
+Após a instalação, você pode importar qualquer componente do Material UI e começar a brincar. Por exemplo, tente alterar a propriedade "variant" no componente "Button" para "outlined" para ver como o estilo muda.
+
+```js
+import * as React from 'react';
+import Button from '@mui/material/Button';
+
+export default function ButtonUsage() {
+  return <Button variant="contained">Hello world</Button>;
+}
+```
+
+## Configuração Global
+
+Como os componentes do Material UI são criados para funcionar de forma isolada, eles não requerem nenhum estilo global. Para uma melhor experiência do usuário e do desenvolvedor, recomendamos adicionar as seguintes configurações globais ao seu aplicativo.
+
+### Meta tag responsiva
+
+Material UI é uma biblioteca mobile-first. Isso significa que escrevemos o código para dispositivos móveis primeiro e depois adaptamos os componentes para telas maiores usando consultas de mídia CSS. Para garantir a renderização adequada e o zoom por toque em todos os dispositivos, adicione a meta tag responsiva da viewport ao seu elemento `<head>`:
+
+```html
+<meta name="viewport" content="initial-scale=1, width=device-width" />
+```
+
+## Temas e templates oficiais
+
+Depois de escolher a sua estrutura preferida, você pode seguir para a documentação de [Templates](https://mui.com/material-ui/getting-started/templates/) e escolher uma interface de usuário pronta para integrar ao projeto.
