@@ -1,6 +1,12 @@
+<div align="center">
+
+![](https://skillicons.dev/icons?i=materialui,react&perline=2)
+
+</div>
+
 ## Visão Geral
 
-Material UI é uma biblioteca de componentes React de código aberto que implementa o Material Design do Google.
+[Material UI](https://mui.com/material-ui/getting-started/) é uma biblioteca de componentes React de código aberto que implementa o Material Design do Google.
 
 ## Instalação
 
