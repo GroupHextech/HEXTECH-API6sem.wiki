@@ -1,8 +1,4 @@
-<div align="center">
-
 ![](https://skillicons.dev/icons?i=materialui,react&perline=2)
-
-</div>
 
 ## Visão Geral
 
