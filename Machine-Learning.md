@@ -20,7 +20,7 @@ Funciona com base em treinamento, e para ele, usaremos um dataset (avaliações 
 Construiremos uma rede neural para análise dessas avaliações, treinaremos ela e então usaremos o resultado (modelo) para gerar a análise.
 
 ## Requisitos
-É necessário importar as seguintes bibliotecas para possibilitar a criação do modelo:
+É necessário importar as seguintes bibliotecas para possibilitar a criação do modelo:\
 `import`
 
 ## Materiais de apoio
