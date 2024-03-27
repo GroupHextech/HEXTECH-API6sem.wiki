@@ -18,12 +18,14 @@ Funciona com base em treinamento, e para ele, usaremos um dataset (avaliações 
 
 ### Como usaremos?
 Construiremos uma rede neural para análise dessas avaliações, treinaremos ela e então usaremos o resultado (modelo) para gerar a análise.
+Como primeiro teste utilizaremos um agoritmo pronto chamado Multinomial Naive Bayes, ou seja, no lugar de criar as camadas da rede usaremos esse algoritmo pra testar e gerar um modelo, que também será testado.
 
 ## Requisitos
 É necessário importar as seguintes bibliotecas para possibilitar a criação do modelo:\
 `import`
 
 ## Materiais de apoio
+* ]Análise de Sentimento de Tweets na BlackFiday](https://www.kaggle.com/code/leandroal/an-lise-de-sentimento-de-tweets-na-blackfiday)
 
 
 
