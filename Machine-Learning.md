@@ -3,7 +3,7 @@
 # Guia rápido de Machine Learning
 
 Tópicos:
-* [Introdução](https://github.com/GroupHextech/HEXTECH-API6sem/wiki/Machine-Learning#vis%C3%A3o-geral)
+* [Introdução](https://github.com/GroupHextech/HEXTECH-API6sem/wiki/Machine-Learning#introdu%C3%A7%C3%A3o)
 * [Requisitos](https://github.com/GroupHextech/HEXTECH-API6sem/wiki/Machine-Learning#requisitos)
 * [Materiais de apoio](https://github.com/GroupHextech/HEXTECH-API6sem/wiki/Machine-Learning#materiais-de-apoio)
 
