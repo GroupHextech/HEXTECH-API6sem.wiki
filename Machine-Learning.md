@@ -25,7 +25,7 @@ Como primeiro teste utilizaremos um agoritmo pronto chamado Multinomial Naive Ba
 `import`
 
 ## Materiais de apoio
-* ]Análise de Sentimento de Tweets na BlackFiday](https://www.kaggle.com/code/leandroal/an-lise-de-sentimento-de-tweets-na-blackfiday)
+* [Análise de Sentimento de Tweets na BlackFiday](https://www.kaggle.com/code/leandroal/an-lise-de-sentimento-de-tweets-na-blackfiday)
 
 
 
