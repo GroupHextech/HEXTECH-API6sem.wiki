@@ -6,7 +6,7 @@ Tópicos:
 
 * [Visão Geral](https://github.com/GroupHextech/HEXTECH-API6sem/wiki/Machine-Learning#vis%C3%A3o-geral)
 * [Requisitos](https://github.com/GroupHextech/HEXTECH-API6sem/wiki/Machine-Learning#requisitos)
-* Materiais de apoio
+* [Materiais de apoio](https://github.com/GroupHextech/HEXTECH-API6sem/wiki/Machine-Learning#materiais-de-apoio)
 
 
 ## Visão Geral
