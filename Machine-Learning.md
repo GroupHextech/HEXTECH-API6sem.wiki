@@ -3,6 +3,7 @@
 **Tópicos**
 * [Introdução](https://github.com/GroupHextech/HEXTECH-API6sem/wiki/Machine-Learning#introdu%C3%A7%C3%A3o)
 * [Requisitos](https://github.com/GroupHextech/HEXTECH-API6sem/wiki/Machine-Learning#requisitos)
+* [Códigos]
 * [Materiais de apoio](https://github.com/GroupHextech/HEXTECH-API6sem/wiki/Machine-Learning#materiais-de-apoio)
 
 ---
@@ -18,6 +19,10 @@ Construiremos uma rede neural para análise dessas avaliações, treinaremos ela
 Como primeiro teste utilizaremos um agoritmo pronto chamado Multinomial Naive Bayes, ou seja, no lugar de criar as camadas da rede usaremos esse algoritmo pra testar e gerar um modelo, que também será testado.
 
 ## Requisitos
+
+### Dataset
+
+### Bibliotecas
 Para o primeiro teste importamos as seguintes bibliotecas:\
 `from sklearn.naive_bayes import MultinomialNB`
 
