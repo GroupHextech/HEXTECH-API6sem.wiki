@@ -1,0 +1,28 @@
+EM CONSTRUÇÃO
+
+# Guia rápido de Machine Learning
+
+Tópicos:
+
+* Visão Geral
+* Requisitos
+* Materiais de apoio
+
+
+## Visão Geral
+
+### O que é?
+Área da inteligência artificial que ensina os computadores a aprenderem com dados para tomarem decisões ou realizarem tarefas sem serem explicitamente programados para isso. Em vez de seguir instruções específicas, os programas de Machine Learning utilizam algoritmos que analisam dados e identificam padrões, permitindo que façam previsões ou tomem decisões com base nesses padrões. É como se os computadores fossem capazes de aprender com experiências passadas para realizar tarefas no futuro.
+Funciona com base em treinamento, e para ele, usaremos um dataset (avaliações da Americanas).
+
+
+### Como usaremos?
+Construiremos uma rede neural para análise dessas avaliações, treinaremos ela e então usaremos o resultado (modelo) para gerar a análise.
+
+## Requisitos
+É necessário importar as seguintes bibliotecas para possibilitar a criação do modelo:
+`import`
+
+
+
+
