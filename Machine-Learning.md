@@ -5,7 +5,7 @@ EM CONSTRUÇÃO
 Tópicos:
 
 * [Visão Geral](https://github.com/GroupHextech/HEXTECH-API6sem/wiki/Machine-Learning#vis%C3%A3o-geral)
-* Requisitos
+* [Requisitos](https://github.com/GroupHextech/HEXTECH-API6sem/wiki/Machine-Learning#requisitos)
 * Materiais de apoio
 
 
@@ -23,6 +23,7 @@ Construiremos uma rede neural para análise dessas avaliações, treinaremos ela
 É necessário importar as seguintes bibliotecas para possibilitar a criação do modelo:
 `import`
 
+## Materiais de apoio
 
 
 
