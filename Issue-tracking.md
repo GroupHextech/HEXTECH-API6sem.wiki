@@ -24,6 +24,13 @@ na lateral desta janela em informações da task tem uma categoria **Desenvolvim
 ![image](https://github.com/GroupHextech/HEXTECH-API6sem/assets/80331254/d527f2e6-8b17-4a78-9b28-5780170eacf9)
 
 <br />
+
+Após clicar em **Criar Branch** irá abrir uma nova aba do navegado, nela selecione em qual repositório ira criar a branch
+
+![image](https://github.com/GroupHextech/HEXTECH-API6sem/assets/80331254/931bb4ff-37f2-4283-8859-6018db8b33d2)
+
+<br />
+<br />
 <br />
 
 4 - A cada commit, crie sempre a partir do Jira, ao clicar em **Criar commit** será sugerido o comando do commit, 
