@@ -10,9 +10,11 @@ Usaremos [esse site](https://www.mongodb.com/pt-br/cloud/atlas/register) para cr
 ## Entrar na Organização
 <p>1- Entrar no email e aceitar o convite</p>
 <img src="https://github.com/GroupHextech/HEXTECH-API6sem/assets/77200265/286693db-376f-49f5-872f-8c60cc99035d" style="float:left;">
+<br>
 <p>2- Ao criar sua conta no Atlas uma Organização Automaticamente será criada, agora você precisa entrar na organização do Projeto</p>
 <img src="https://github.com/GroupHextech/HEXTECH-API6sem/assets/77200265/5050e7df-6492-4730-bbc5-1fc6400c2f6d" style="float:left;">
 <img src="https://github.com/GroupHextech/HEXTECH-API6sem/assets/77200265/28a64f5a-3afd-4eae-b989-b7affd7d69ee" style="float:left;">
+<br>
 <p>3- Ao clicar na pagina da organização os projetos os quais você tem acesso vão aparecer, só clicar no nome para acessar</p>
 <img src="https://github.com/GroupHextech/HEXTECH-API6sem/assets/77200265/e2923d1f-51d1-49a5-b235-d635ae441a87" style="float:left;">
 
