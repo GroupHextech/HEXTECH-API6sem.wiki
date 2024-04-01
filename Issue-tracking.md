@@ -8,12 +8,14 @@ para isto siga os passos abaixo:
 
 <br />
 <br />
+<br />
 
 2 - clique nesta task e irá abrir a janela com descrição da task, 
 na lateral desta janela em informações da task tem uma categoria **Desenvolvimento**
 
 ![image](https://github.com/GroupHextech/HEXTECH-API6sem/assets/80331254/f6c028a0-cbb9-4c00-b9c1-dbf9f945cbba)
 
+<br />
 <br />
 <br />
 
@@ -31,11 +33,13 @@ sendo que a mensagem de commit deve sempre inicar com o código da task do Jira
 
 <br />
 <br />
+<br />
 
 5 - Quando finalizar o desenvolvimento, faça a solicitação de **Pull Request** pelo Jira
 
 ![image](https://github.com/GroupHextech/HEXTECH-API6sem/assets/80331254/ded04891-ba3e-4351-a7c0-cb698b86e874)
 
+<br />
 <br />
 <br />
 
