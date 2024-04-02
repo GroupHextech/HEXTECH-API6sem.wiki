@@ -1,4 +1,4 @@
-# Documentação React
+# Documentação React ![](https://skillicons.dev/icons?i=react&perline=2)
 ### Introdução ao React
 React é uma biblioteca JavaScript de código aberto amplamente utilizada para construir interfaces de usuário (UI) interativas e dinâmicas. Desenvolvida pelo Facebook, o React oferece eficiência, flexibilidade e reatividade, permitindo o desenvolvimento de aplicações complexas de forma organizada e escalável.
 
