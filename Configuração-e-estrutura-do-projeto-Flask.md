@@ -1,8 +1,10 @@
-## Configurações iniciais no ambiente Windows
+## Flask
+<p>O flask segue a filosofia "customization over convention" ou seja ele não impoe uma estrutura e deixa o desenvolvedor escolher como organizar seu projeto.</p>
 
+## Configurações Iniciais no Ambiente Windows
 * Os pré-requisitos básicos e ter o python 3.11 ou superior instalado e o gerenciador de pacotes pip no ambiente Windows.
-* O esqueleto incial do projeto flask:
 
+## Estrutura do Nosso Projeto
 - src (Pasta raiz do projeto Flask contendo o código fonte da aplicação)
   - controller (Contém controladores que gerenciam as rotas e a lógica de negócio)
     - __init__.py (Torna a pasta um módulo Python, e importa os blueprints dos controllers)
@@ -20,12 +22,9 @@
 - requirements.txt (Lista todas as dependências do projeto)
 - wsgi.py (Ponto de entrada para servir a aplicação usando um servidor WSGI)
 
-
-
 ![image](https://github.com/GroupHextech/HEXTECH-API6sem/assets/84921620/62497384-4119-434b-bcf2-0ad3b907d1de)
 
-
-* Detalhamento do Conteúdo e Fluxo dos Arquivos
+## Detalhamento do Conteúdo e Fluxo dos Arquivos
 1. src/wsgi.py: Este arquivo é usado como o ponto de entrada para servir sua aplicação Flask usando um servidor WSGI. Ele importa a instância do app desrc/app.py e a executa se este arquivo for o módulo principal.
 
 2. src/app.py: Aqui, a aplicação Flask é criada e configurada. Os CORS (Cross-Origin Resource Sharing) são habilitados para permitir solicitações de domínios cruzados. Este arquivo também registra blueprints, que são conjuntos de operações relacionadas que podem ser agrupadas.
@@ -36,7 +35,7 @@
 
 5. src/controller/test.py: Define um blueprint para um grupo de rotas. Um blueprint é uma maneira de organizar um grupo de rotas relacionadas. Neste arquivo, uma rota '/test' é definida, que simplesmente retorna a string "Hello, World!" quando acessada.
 
-* Fluxo de Relacionamento entre os Arquivos
+## Fluxo de Relacionamento entre os Arquivos
 1. wsgi.py é o ponto de entrada que, ao rodar, utiliza o app definido em app.py.
 
 2. app.py cria a aplicação Flask e registra blueprints. Este arquivo é central para o funcionamento da aplicação, pois aqui os CORS são habilitados e os blueprints definidos em controller/test.py são registrados.
