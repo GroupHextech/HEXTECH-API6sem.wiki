@@ -6,23 +6,11 @@
 
 ## Estrutura do Nosso Projeto
 - src (Pasta raiz do projeto Flask contendo o código fonte da aplicação)
-  - controller (Contém controladores que gerenciam as rotas e a lógica de negócio)
-    - __init__.py (Torna a pasta um módulo Python, e importa os blueprints dos controllers)
-    - test.py (Define um blueprint e rotas para endpoints específicos)
-  - exception (Destinada a armazenar classes de exceção personalizadas)
-  - model (Pasta para modelos, representando a estrutura dos dados)
-  - schema (Contém esquemas para validação de dados, geralmente usado com Marshmallow)
-  - services (Serviços para lógica de negócios complexa e interação com o banco de dados)
-  - utils (Utilitários e funções de ajuda comuns a várias partes do projeto)
-  - __init__.py (Inicializa o pacote src, importando módulos necessários)
-  - app.py (Cria e configura a instância da aplicação Flask)
-- .gitignore (Especifica arquivos intencionalmente não rastreados para ignorar)
-- docker-compose.yml (Define e executa aplicações Docker multi-container)
-- Dockerfile (Constrói uma imagem Docker para a aplicação)
-- requirements.txt (Lista todas as dependências do projeto)
-- wsgi.py (Ponto de entrada para servir a aplicação usando um servidor WSGI)
-
-![image](https://github.com/GroupHextech/HEXTECH-API6sem/assets/84921620/62497384-4119-434b-bcf2-0ad3b907d1de)
+  - database (Pasta para interação direta em com Mongo)
+  - repositories(Pasta para manipular objetos da conexão com Mongo)
+  - routes (Pasta para escrever rotas de conexão)
+- app.py (Inicialização da aplicação)
+- settings.py(configurações do projeto)
 
 ## Detalhamento do Conteúdo e Fluxo dos Arquivos
 1. src/wsgi.py: Este arquivo é usado como o ponto de entrada para servir sua aplicação Flask usando um servidor WSGI. Ele importa a instância do app desrc/app.py e a executa se este arquivo for o módulo principal.
