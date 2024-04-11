@@ -2,8 +2,8 @@
 
 **Tópicos**
 * [Introdução](https://github.com/GroupHextech/HEXTECH-API6sem/wiki/Machine-Learning#introdu%C3%A7%C3%A3o)
-* [Requisitos](https://github.com/GroupHextech/HEXTECH-API6sem/wiki/Machine-Learning#requisitos)
-* [Códigos]
+* [Bibliotecas]()
+* [Código]()
 * [Materiais de apoio](https://github.com/GroupHextech/HEXTECH-API6sem/wiki/Machine-Learning#materiais-de-apoio)
 
 ---
@@ -18,16 +18,14 @@ Funciona com base em treinamento, e para ele, usaremos um dataset (avaliações 
 Construiremos uma rede neural para análise dessas avaliações, treinaremos ela e então usaremos o resultado (modelo) para gerar a análise.
 Como primeiro teste utilizaremos um agoritmo pronto chamado Multinomial Naive Bayes, ou seja, no lugar de criar as camadas da rede usaremos esse algoritmo pra testar e gerar um modelo, que também será testado.
 
-## Requisitos
-
 ### Dataset
+O dataset utilizado pode ser encontrado em [b2w-reviews01](https://github.com/americanas-tech/b2w-reviews01)
 
 ### Bibliotecas
 Para o primeiro teste importamos as seguintes bibliotecas:\
 `from sklearn.naive_bayes import MultinomialNB`
 
 ## Materiais de apoio
-* [Análise de Sentimento de Tweets na BlackFiday](https://www.kaggle.com/code/leandroal/an-lise-de-sentimento-de-tweets-na-blackfiday)
-
+* [Análise de sentimentos](https://imasters.com.br/desenvolvimento/analise-de-sentimentos-aprenda-de-uma-vez-por-todas-como-funciona-utilizando-dados-do-twitter)
 
 
