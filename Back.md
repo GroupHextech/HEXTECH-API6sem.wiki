@@ -18,7 +18,7 @@ Os pré-requisitos básicos e ter o [Python](https://www.python.org/downloads/) 
 - Instalar ambiente virtual:
   - pip install virtualenv
 - Criar o ambiente virtual:
-  - py -m venv .myenv
+  - python -m venv .myenv
 - iniciar o ambiente virtual:
   - .myenv\Scripts\activate
 
