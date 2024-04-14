@@ -1,5 +1,3 @@
-# Git Submodules
-
 ![](https://skillicons.dev/icons?i=git)
 
 ### Por que usar submódulos?
