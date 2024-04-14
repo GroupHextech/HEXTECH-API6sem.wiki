@@ -1,6 +1,6 @@
 <p>Regras acordadas pela equipe sobre pegar e entregar tasks</p>
 
-## DOR
+## DoR
 <p>Uma task pode ser pega quando:</p>
 
 - Está no painel da sprint atual no jira
@@ -9,7 +9,7 @@
 
 <p>Caso a task não esteja muito clara falar com o master para explicações e atualização da descrição</p>
 
-## DON
+## DoD
 <p>Para concluir uma task:</p>
 
 - Fazer pull request para outro membro avaliar
