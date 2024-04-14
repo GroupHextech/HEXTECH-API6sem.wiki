@@ -54,7 +54,7 @@ Para rodar arquivos tipo .ipynb (Jupyter Notebook) utilizando seu ambiente virtu
 
 Mais informações podem ser encontradas nessa página que foi utilizada como material de referência: ["Guia completo para Usar o Virtual Environment (venv) no Python"](https://dev.to/franciscojdsjr/guia-completo-para-usar-o-virtual-environment-venv-no-python-57bo)
 
-O código com algoritmo Naive Bayes pode ser encontrado na branch:[]() 
+O código com algoritmo Naive Bayes pode ser encontrado na branch:[Início Machine Learning com Naive Bayes](https://github.com/GroupHextech/api6-back/tree/API6-27-Inicio-Machine-Learning-Naive-Bayes) 
 
 Para rodá-lo, é necessário fazer o treinamento na sua máquina pois ainda não importamos o modelo, e para isso, basta substituir o caminho que consta no código pelo caminho onde a base está em seu computador, nesse trecho:
 
