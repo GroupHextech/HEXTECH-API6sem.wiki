@@ -1,5 +1,3 @@
-********************* EM CONSTRUÇÃO 
-
 **Tópicos**
 * [Introdução](https://github.com/GroupHextech/HEXTECH-API6sem/wiki/Machine-Learning#introdu%C3%A7%C3%A3o)
 * [Bibliotecas]()
@@ -21,11 +19,53 @@ Como primeiro teste utilizaremos um agoritmo pronto chamado Multinomial Naive Ba
 ### Dataset
 O dataset utilizado pode ser encontrado em [b2w-reviews01](https://github.com/americanas-tech/b2w-reviews01)
 
+### Ambiente virtual
+Recomenda-se o uso de ambiente virtual em virtude das bibliotecas necessárias, para evitar futuros conflitos. O ambiente pode ser feito da seguinte forma:
+
+* Abra um terminal;
+* Navegue até o diretório onde deseja guardar seu ambiente virtual;
+* Crie o ambiente: `python -m venv <nome_do_ambiente>`;
+* Ative o ambiente: `<nome_do_ambiente>\Scripts\activate`;
+* Para desativar, basta rodar: `deactivate`
+
+Para selecionar o ambiente virtual como kernel do Jupyter Notebook, e assim rodar no
+
+
 ### Bibliotecas
-Para o primeiro teste importamos as seguintes bibliotecas:\
-`from sklearn.naive_bayes import MultinomialNB`
+Para o primeiro teste importamos as seguintes bibliotecas:
+
+```
+import nltk
+import re
+import pandas as pd
+from sklearn.feature_extraction.text import CountVectorizer
+from sklearn.naive_bayes import MultinomialNB
+from sklearn import metrics
+from sklearn.model_selection import cross_val_predict
+```
+
+## Código:
+Para rodar arquivos tipo .ipynb (Jupyter Notebook) utilizando seu ambiente virtual como kernel, para que não tenha que instalar as bibliotecas na sua máquina, basta fazer:
+* Instale o pacote 'ipykernel' no seu ambiente virtual (depois de ativar o ambiente): `pip install ipykernel`;
+* Adicione o kernel do ambiente virtual ao Jupyer Notebook: `python -m ipykernel install --user --name=<nome_do_seu_kernel>`;
+* Depois, basta selecionar o kernel no Jupyter ou na sua IDE. Exemplo no VS Code (caso não esteja vendo, selecionar "Select Another Kernel"):
+
+![image](https://github.com/GroupHextech/HEXTECH-API6sem/assets/81494654/e112116a-91c8-43ba-ad62-ca5d00bfc140)
+
+Mais informações podem ser encontradas nessa página que foi utilizada como material de referência: ["Guia completo para Usar o Virtual Environment (venv) no Python"](https://dev.to/franciscojdsjr/guia-completo-para-usar-o-virtual-environment-venv-no-python-57bo)
+
+O código com algoritmo Naive Bayes pode ser encontrado na branch:[]() 
+
+Para rodá-lo, é necessário fazer o treinamento na sua máquina pois ainda não importamos o modelo, e para isso, basta substituir o caminho que consta no código pelo caminho onde a base está em seu computador, nesse trecho:
+
+![image](https://github.com/GroupHextech/HEXTECH-API6sem/assets/81494654/a8f805f6-4949-483d-a451-fa976375a1bb)
+
+Então, depois do treinamento e criação do modelo, é possível testar o algoritmo substituindo as frases desse array para qualquer uma que quiser (dentro do contexto), tendo o resultado como saída em outro array, com a cliassificação "Negative" e "Positive":
+
+![image](https://github.com/GroupHextech/HEXTECH-API6sem/assets/81494654/1b98261d-ee59-455a-bb0f-0ba4cb9ff33f)
+
 
 ## Materiais de apoio
 * [Análise de sentimentos](https://imasters.com.br/desenvolvimento/analise-de-sentimentos-aprenda-de-uma-vez-por-todas-como-funciona-utilizando-dados-do-twitter)
-
+* ["Guia completo para Usar o Virtual Environment (venv) no Python"](https://dev.to/franciscojdsjr/guia-completo-para-usar-o-virtual-environment-venv-no-python-57bo)
 
