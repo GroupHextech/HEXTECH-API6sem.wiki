@@ -30,7 +30,10 @@ Recomenda-se o uso de ambiente virtual em virtude das bibliotecas necessárias, 
 
 
 ### Bibliotecas
-Para o primeiro teste precisamos instalar e importar algumas bibliotecas. O primeiro passo é a instalação com o utiliário 'pip', para isso, basta rodar no seu terminal (com o ambiente virtual ativado, caso esteja usando um): `pip install nltk pandas numpy matplotlib scikit-learn tabulate`
+Para o primeiro teste precisamos instalar e importar algumas bibliotecas. O primeiro passo é a instalação com o utiliário 'pip', para isso, basta rodar no seu terminal (com o ambiente virtual ativado, caso esteja usando um): 
+`pip install nltk pandas numpy matplotlib scikit-learn tabulate`
+
+Depois, no notebook do código é só rodar os imports:
 
 ```
 import nltk
