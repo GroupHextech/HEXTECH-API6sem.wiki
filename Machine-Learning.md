@@ -32,7 +32,7 @@ Para selecionar o ambiente virtual como kernel do Jupyter Notebook, e assim roda
 
 
 ### Bibliotecas
-Para o primeiro teste importamos as seguintes bibliotecas:
+Para o primeiro teste precisamos instalar e importar algumas bibliotecas. O primeiro passo é a instalação com o utiliário 'pip', para isso, basta rodar no seu terminal (com o ambiente virtual ativado, caso esteja usando um): `pip install nltk pandas numpy matplotlib scikit-learn tabulate`
 
 ```
 import nltk
