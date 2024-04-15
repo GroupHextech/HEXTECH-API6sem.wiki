@@ -26,9 +26,7 @@ Recomenda-se o uso de ambiente virtual em virtude das bibliotecas necessárias, 
 * Navegue até o diretório onde deseja guardar seu ambiente virtual;
 * Crie o ambiente: `python -m venv <nome_do_ambiente>`;
 * Ative o ambiente: `<nome_do_ambiente>\Scripts\activate`;
-* Para desativar, basta rodar: `deactivate`
 
-Para selecionar o ambiente virtual como kernel do Jupyter Notebook, e assim rodar no
 
 
 ### Bibliotecas
