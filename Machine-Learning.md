@@ -38,10 +38,15 @@ Para o primeiro teste importamos as seguintes bibliotecas:
 import nltk
 import re
 import pandas as pd
+import csv
+import numpy as np
+import matplotlib.pyplot as plt
+from tabulate import tabulate
 from sklearn.feature_extraction.text import CountVectorizer
 from sklearn.naive_bayes import MultinomialNB
 from sklearn import metrics
-from sklearn.model_selection import cross_val_predict
+from sklearn.model_selection import cross_val_predict, train_test_split
+from IPython.display import display
 ```
 
 ## Código:
