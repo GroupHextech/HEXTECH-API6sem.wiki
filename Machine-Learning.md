@@ -14,7 +14,9 @@ Funciona com base em treinamento, e para ele, usaremos um dataset (avaliações 
 
 ### Como usaremos?
 Construiremos uma rede neural para análise dessas avaliações, treinaremos ela e então usaremos o resultado (modelo) para gerar a análise.
-Como primeiro teste utilizaremos um agoritmo pronto chamado Multinomial Naive Bayes, ou seja, no lugar de criar as camadas da rede usaremos esse algoritmo pra testar e gerar um modelo, que também será testado.
+Como primeiro teste utilizamos um agoritmo pronto chamado Multinomial Naive Bayes, ou seja, no lugar de criar as camadas da rede usaremos esse algoritmo pra testar e gerar um modelo, que também será testado. O primeiro teste foi finalizado e obtivemos acurácia de 50%, isso sem considerar classificação neutra dos comentários.
+
+Para segundo teste, vamos usar a biblioteca `textblob`, que é uma biblioteca Python voltada para o processamento de dados textuais, o principal objeto de estudo do NLP. Além disso, ela tem a missão de simplificar alguns processos importantes, usando - por baixo dos panos - as bibliotecas NLTK e Pattern.
 
 ### Dataset
 O dataset utilizado pode ser encontrado em [b2w-reviews01](https://github.com/americanas-tech/b2w-reviews01)
@@ -74,6 +76,7 @@ Então, depois do treinamento e criação do modelo, é possível testar o algor
 
 
 ## Materiais de apoio
-* [Análise de sentimentos](https://imasters.com.br/desenvolvimento/analise-de-sentimentos-aprenda-de-uma-vez-por-todas-como-funciona-utilizando-dados-do-twitter)
 * ["Guia completo para Usar o Virtual Environment (venv) no Python"](https://dev.to/franciscojdsjr/guia-completo-para-usar-o-virtual-environment-venv-no-python-57bo)
+* [Análise de sentimentos com Naive Bayes](https://imasters.com.br/desenvolvimento/analise-de-sentimentos-aprenda-de-uma-vez-por-todas-como-funciona-utilizando-dados-do-twitter)
+* [TextBlob - uma alternativa para o Processamento de Linguagem Natural](https://www.alura.com.br/artigos/textblob-alternativa-para-processamento-linguagem-natural)
 
