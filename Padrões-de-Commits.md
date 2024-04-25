@@ -341,4 +341,14 @@ O commit semântico possui os elementos estruturais abaixo (tipos), que informam
   </tbody>
 </table>
 
+## 🦾 Nosso projeto
+
+No nosso projeto, além do padrão acima também usamos a chave da task no Jira. 
+
+![image](https://github.com/GroupHextech/HEXTECH-API6sem/assets/61568495/03753003-f49b-4da4-941d-62517abc55c6)
+
+O resultado seria algo como:
+
+```git commit -m "API6-33 :recycle: refactor: Passando para arrow functions"```
+
 Também disponível em: https://github.com/iuricode/padroes-de-commits
