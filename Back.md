@@ -25,6 +25,7 @@ Os pré-requisitos básicos e ter o [Python](https://www.python.org/downloads/) 
 ## Inicialização Projeto Local Host
 - Em api6-back:
   - set FLASK_APP=app.py
+  - python.exe -m pip install --upgrade pip
   - pip install -r requirements.txt
 - Em api6-back/src:
   - flask run
