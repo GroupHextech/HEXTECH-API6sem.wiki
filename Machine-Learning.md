@@ -79,4 +79,5 @@ Então, depois do treinamento e criação do modelo, é possível testar o algor
 * ["Guia completo para Usar o Virtual Environment (venv) no Python"](https://dev.to/franciscojdsjr/guia-completo-para-usar-o-virtual-environment-venv-no-python-57bo)
 * [Análise de sentimentos com Naive Bayes](https://imasters.com.br/desenvolvimento/analise-de-sentimentos-aprenda-de-uma-vez-por-todas-como-funciona-utilizando-dados-do-twitter)
 * [TextBlob - uma alternativa para o Processamento de Linguagem Natural](https://www.alura.com.br/artigos/textblob-alternativa-para-processamento-linguagem-natural)
+* [Familia Booster](https://www.datarisk.io/gradient-boosting-parte-3-xgboost-vs-lightgbm-vs-catboost/)
 
