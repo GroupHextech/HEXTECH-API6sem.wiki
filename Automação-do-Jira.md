@@ -11,7 +11,7 @@ Para mover uma task para "`EM PROGRESSO`":
 ## 🔍 EM ANÁLISE
 
 Para mover uma task para "`EM ANÁLISE`":
-- Faça um pull request (PR) da sua branch para a branch `develop`
+- Faça um pull request (PR) da sua branch para a `develop`
 - Feito! 👍🏼
 
 ## ✅ CONCLUÍDO
