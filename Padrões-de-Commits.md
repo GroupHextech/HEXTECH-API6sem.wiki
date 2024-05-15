@@ -350,5 +350,6 @@ No nosso projeto, além do padrão acima também usamos a chave da task no Jira.
 O resultado seria algo como:
 
 ```git commit -m "API6-33 :recycle: refactor: Passando para arrow functions"```
+- git commit -m "API6-33 ♻️ refactor: Passando para arrow functions"
 
 Também disponível em: https://github.com/iuricode/padroes-de-commits
