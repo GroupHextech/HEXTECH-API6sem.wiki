@@ -5,6 +5,7 @@ Para mover uma task para "`EM PROGRESSO`":
 - Clicar em "Criar branch"
 
 ![image](https://github.com/GroupHextech/HEXTECH-API6sem/assets/61568495/609276a7-3201-4f77-8dd8-5abcd4326ab0)
+- Selecione o repositório e a branch (normalmente a `develop`)
 - Feito! 👍🏼
 
 ## 🔍 EM ANÁLISE
@@ -16,6 +17,6 @@ Para mover uma task para "`EM ANÁLISE`":
 ## ✅ CONCLUÍDO
 
 Para mover uma task para "`CONCLUÍDO`":
-- Depois que alguém revisar o seu PR, faça o merge da sua branch com a branch `develop`
+- Depois que alguém revisar o seu PR, faça o merge da sua branch com a `develop`
 - Feito! 👍🏼
 
