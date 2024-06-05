@@ -5,12 +5,12 @@
 Os pré-requisitos básicos e ter o [Python](https://www.python.org/downloads/) 3.11 ou superior instalado e o gerenciador de pacotes [pip](https://pypi.org/project/pip/) no ambiente Windows.
 
 ## Estrutura do Nosso Projeto
-- src (Pasta raiz do projeto Flask contendo o código fonte da aplicação)
-  - database (Pasta para interação direta em com Mongo)
-  - repositories(Pasta para manipular objetos da conexão com Mongo)
-  - routes (Pasta para escrever rotas de conexão)
-- app.py (Inicialização da aplicação)
-- settings.py(configurações do projeto)
+* 📂[src/]()                 (Diretório principal do projeto Flask contendo o código-fonte da aplicação)
+* ├── 📁[database/]()        (Diretório para interações diretas com o MongoDB e o Firebase)
+* ├── 📁[repositories/]()    (Diretório para manipular objetos de conexão com o MongoDB)
+* ├── 📁[routes/]()          (Diretório para definição das rotas da aplicação)
+* ├── 📄[app.py]()           (Arquivo principal para inicialização da aplicação)
+* └── 📄[settings.py]()      (Arquivo de configurações do projeto)
 
 ## Ambiente Virtual
 <p> O ambiente virtual é usado para isolar projetos do resto do sistema, assim você consegue ter o projeto com todas as dependencias sem instalar as dependencia em sua maquina</p>
