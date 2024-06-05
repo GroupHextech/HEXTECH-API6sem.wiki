@@ -1,5 +1,5 @@
 ## Flask
-<p>O flask segue a filosofia "customization over convention" ou seja ele não impoe uma estrutura e deixa o desenvolvedor escolher como organizar seu projeto.</p>
+<p>O Flask segue a filosofia "customization over convention", ou seja, ele não impõe uma estrutura e deixa o desenvolvedor escolher como organizar seu projeto.</p>
 
 ## Configurações Iniciais no Ambiente Windows
 Os pré-requisitos básicos e ter o [Python](https://www.python.org/downloads/) 3.11 ou superior instalado e o gerenciador de pacotes [pip](https://pypi.org/project/pip/) no ambiente Windows.
@@ -13,7 +13,7 @@ Os pré-requisitos básicos e ter o [Python](https://www.python.org/downloads/) 
 * └── 📄[settings.py]()      (Arquivo de configurações do projeto)
 
 ## Ambiente Virtual
-<p> O ambiente virtual é usado para isolar projetos do resto do sistema, assim você consegue ter o projeto com todas as dependencias sem instalar as dependencia em sua maquina</p>
+<p> O ambiente virtual é usado para isolar projetos do resto do sistema, assim você consegue ter o projeto com todas as dependências sem instalar as dependência em sua maquina</p>
 
 - Instalar ambiente virtual:
 ```powershell
